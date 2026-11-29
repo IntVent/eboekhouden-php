@@ -18,7 +18,7 @@ class EboekhoudenAdministration implements Arrayable
      * EboekhoudenAdministration constructor.
      * @param array|null $item
      */
-    public function __construct(array $item = null)
+    public function __construct(?array $item = null)
     {
         if (! empty($item)) {
             $this

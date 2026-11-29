@@ -29,7 +29,7 @@ class EboekhoudenMutation implements Arrayable
      * @throws EboekhoudenException
      * @throws \Exception
      */
-    public function __construct(array $item = null)
+    public function __construct(?array $item = null)
     {
         if (! empty($item)) {
             $this

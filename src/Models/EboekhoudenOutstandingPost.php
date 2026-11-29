@@ -23,7 +23,7 @@ class EboekhoudenOutstandingPost implements Arrayable
      * @param  array|null  $item
      * @throws \Exception
      */
-    public function __construct(array $item = null)
+    public function __construct(?array $item = null)
     {
         if (! empty($item)) {
             $this

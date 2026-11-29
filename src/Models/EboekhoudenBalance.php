@@ -18,7 +18,7 @@ class EboekhoudenBalance implements Arrayable
      * EboekhoudenBalance constructor.
      * @param array|null $item
      */
-    public function __construct(array $item = null)
+    public function __construct(?array $item = null)
     {
         if (! empty($item)) {
             $this
