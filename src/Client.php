@@ -193,7 +193,7 @@ class Client
      * @return array
      * @throws EboekhoudenSoapException
      */
-    public function getArticles(ArticleFilter $filter = null): array
+    public function getArticles(?ArticleFilter $filter = null): array
     {
         if (is_null($filter)) {
             $filter = new ArticleFilter();
@@ -235,7 +235,7 @@ class Client
      * @return array
      * @throws EboekhoudenSoapException
      */
-    public function getRelations(RelationFilter $filter = null): array
+    public function getRelations(?RelationFilter $filter = null): array
     {
         if (is_null($filter)) {
             $filter = new RelationFilter();
@@ -302,7 +302,7 @@ class Client
      * @return array
      * @throws EboekhoudenSoapException
      */
-    public function getLedgers(LedgerFilter $filter = null): array
+    public function getLedgers(?LedgerFilter $filter = null): array
     {
         if (is_null($filter)) {
             $filter = new LedgerFilter();
@@ -336,7 +336,7 @@ class Client
      * @return float
      * @throws EboekhoudenSoapException
      */
-    public function getSaldo(SaldoFilter $filter = null): float
+    public function getSaldo(?SaldoFilter $filter = null): float
     {
         if (is_null($filter)) {
             $filter = new SaldoFilter();
@@ -370,7 +370,7 @@ class Client
      *
      * @throws EboekhoudenSoapException
      */
-    public function getSaldi(SaldiFilter $filter = null): array
+    public function getSaldi(?SaldiFilter $filter = null): array
     {
         if (is_null($filter)) {
             $filter = new SaldiFilter();
@@ -414,7 +414,7 @@ class Client
      * @return array
      * @throws EboekhoudenSoapException
      */
-    public function getInvoices(InvoiceFilter $filter = null): array
+    public function getInvoices(?InvoiceFilter $filter = null): array
     {
         if (is_null($filter)) {
             $filter = new InvoiceFilter();
@@ -458,7 +458,7 @@ class Client
      * @return array
      * @throws EboekhoudenSoapException
      */
-    public function getMutations(MutationFilter $filter = null): array
+    public function getMutations(?MutationFilter $filter = null): array
     {
         if (is_null($filter)) {
             $filter = new MutationFilter();

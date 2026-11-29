@@ -26,7 +26,7 @@ class EboekhoudenMutationLine implements Arrayable
      * EboekhoudenMutationLine constructor.
      * @param array|null $item
      */
-    public function __construct(array $item = null)
+    public function __construct(?array $item = null)
     {
         if (! empty($item)) {
             $this

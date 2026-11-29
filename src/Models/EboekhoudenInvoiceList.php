@@ -27,7 +27,7 @@ class EboekhoudenInvoiceList implements Arrayable
      * @param array|null $item
      * @throws EboekhoudenException
      */
-    public function __construct(array $item = null)
+    public function __construct(?array $item = null)
     {
         if (! empty($item)) {
             $this
